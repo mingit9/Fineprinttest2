@@ -93,13 +93,13 @@ del.fx{text-decoration:none;background:linear-gradient(var(--red),var(--red)) no
 .dbox .tab{display:none}.dbox .th{margin:0 4px 9px;color:var(--sub);font-size:15px}
 .chs{display:flex;flex-direction:column;gap:7px;padding-bottom:6px}.chs button{text-align:left;border:1.5px solid #c5d3ca;border-radius:14px;background:#fff;padding:10px 16px;font-size:16px}.chs button:hover{background:#e3f0e8;border-color:#2f6650}
 /* 협상: 말풍선 채팅 */
-.talk{display:flex;flex-direction:column;width:min(600px,96vw);max-width:none;height:min(780px,96vh);padding:0;overflow:hidden;border-radius:22px;background:#e9eee9}
+.talk{display:flex;flex-direction:column;width:min(720px,96vw);max-width:none;height:min(900px,98vh);padding:0;overflow:hidden;border-radius:22px;background:#e9eee9}
 .th1{display:flex;align-items:center;gap:12px;padding:12px 18px;background:#fff;border-bottom:1px solid #dde1dc}
 .av{display:block;width:46px;height:46px;flex:none;border-radius:50%;background:#d9d5c8 var(--av) center 30%/115% no-repeat}
 .who{flex:1;min-width:0}.who>b{font-size:16px}.pat{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--sub)}.pat .hpbar{width:150px;max-width:100%;height:11px;margin:0;border-radius:6px}.pat .hpbar i{background:#f0ac27}
 .th1 button{border:0;background:#f0f1ee;border-radius:16px;font-size:13px;padding:7px 12px;flex:none}
 .cl{flex:none;margin:10px 14px 4px;background:#fff;border-radius:12px;padding:10px 14px;font-size:13.5px;line-height:1.6;color:#45423d;max-height:100px;overflow-y:auto}.cl b{color:var(--red);margin-right:4px}
-.log{flex:1 1 0;min-height:90px;overflow-y:auto;display:flex;flex-direction:column;gap:8px;padding:14px 16px}
+.log{flex:1 1 0;min-height:110px;overflow-y:auto;display:flex;flex-direction:column;gap:8px;padding:14px 16px}
 .msg{position:relative;flex:none;max-width:80%;padding:10px 15px;border-radius:19px;font-size:15.5px;line-height:1.6;box-shadow:0 1px 2px rgba(0,0,0,.09)}
 .msg.them{align-self:flex-start;margin-left:44px;background:#fff;border-top-left-radius:5px}
 .msg.them::before{content:"";position:absolute;left:-44px;top:0;width:36px;height:36px;border-radius:50%;background:#d9d5c8 var(--av) center 30%/115% no-repeat}
@@ -108,9 +108,9 @@ del.fx{text-decoration:none;background:linear-gradient(var(--red),var(--red)) no
 .msg.sys{align-self:center;max-width:90%;text-align:center;background:#fdf3c4;color:#5c4a08;font-size:13.5px;border-radius:12px;padding:7px 14px;box-shadow:none}
 .msg.new{animation:rise .22s ease-out}@keyframes rise{from{opacity:0;transform:translateY(8px)}}
 .typing{display:flex;gap:5px;padding:15px 16px}.typing i{width:7px;height:7px;border-radius:50%;background:#9aa39c;animation:blink 1s infinite}.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}@keyframes blink{40%{transform:translateY(-4px);background:#5f6b63}}
-.tfoot{flex:none;height:min(290px,38vh);display:flex;flex-direction:column;gap:9px;background:#fff;border-top:1px solid #dde1dc;padding:11px 14px 12px}
-#tact{flex:1;min-height:0;overflow-y:auto;display:flex;flex-direction:column}.tfoot.busy #tact{pointer-events:none}
-.opts{display:flex;flex-direction:column;gap:6px}.opts button{flex:none;text-align:left;border:1.5px solid #c5d3ca;border-radius:14px;background:#f6faf7;padding:8px 13px;font-size:14px;line-height:1.5}.opts button:hover{background:#e3f0e8;border-color:#2f6650}
+.tfoot{flex:0 1 auto;min-height:0;overflow-y:auto;display:flex;flex-direction:column;gap:9px;background:#fff;border-top:1px solid #dde1dc;padding:11px 14px 12px}
+#tact{flex:none;display:flex;flex-direction:column}.tfoot.busy #tact{pointer-events:none}
+.opts{display:flex;flex-direction:column;gap:5px}.opts button{flex:none;text-align:left;border:1.5px solid #c5d3ca;border-radius:14px;background:#f6faf7;padding:8px 13px;font-size:14px;line-height:1.5}.opts button:hover{background:#e3f0e8;border-color:#2f6650}
 .say{display:flex;gap:8px;flex:none}.say input{flex:1;min-width:0;border-radius:22px;padding:9px 16px;font-size:14.5px}.say button{flex:none;border-radius:22px;padding:8px 18px;background:#2f6650;border-color:#2f6650}.tfoot.done .say{visibility:hidden}.tfoot.done{gap:0}.tfoot.done .say{height:0}
 .deal{margin:auto 0;background:#eef7f1;border:2px solid #2f6650;border-radius:16px;padding:13px 16px;font-size:14.5px}.deal p{margin:6px 0 12px}.deal.warn{background:#fdf0ed;border-color:var(--red)}.deal .btns{display:flex;gap:8px;flex-wrap:wrap}.deal button{border-radius:20px}
 /* 결과 */
@@ -133,7 +133,7 @@ del.fx{text-decoration:none;background:linear-gradient(var(--red),var(--red)) no
 @media (max-width:760px){.inkan,.inkan:hover{right:8px;bottom:8px;width:150px}.tool{zoom:.8}.cap{font-size:13px;padding:6px 8px}.left{max-width:170px}.paper{width:94vw;min-height:0;margin-top:104px;padding:30px 20px 44px;font-size:calc(16.5px*var(--z,1))}.deskview::after{height:190px}.status{top:10px;left:10px}.status small{display:none}.prog{right:10px;top:10px}.left{width:180px;left:10px;bottom:10px}.left .card{display:none}
 #phw{width:46vw}#phw.open{width:min(320px,90vw)}#phw:not(.open) .bar button{display:none}#phw:not(.open) .bar{padding:0 11px;font-size:11px}#phw:not(.open) .isl{width:58px}
 .bubble{right:auto;bottom:auto;left:5vw;top:104px;width:90vw;font-size:16px;padding:16px 20px}.bubble::after{right:auto;left:50%;bottom:-15px;width:26px;height:16px;clip-path:polygon(0 0,100% 0,55% 100%)}.sil{height:30vh;right:50%;transform:translateX(50%);bottom:270px;max-width:none}.cover{padding:30px 24px}
-.talk{width:100vw;height:100%;border-radius:0}.th1{padding:10px 12px}.pat .hpbar{width:110px}.cl{margin:8px 10px 4px;max-height:90px;font-size:13px}.log{padding:10px}.msg{max-width:86%;font-size:15px}.tfoot{height:40vh;padding:9px 10px}.scroll{inset:104px 0 0 0}.card{padding:22px 18px}}
+.talk{width:100vw;height:100%;border-radius:0}.th1{padding:10px 12px}.pat .hpbar{width:110px}.cl{margin:8px 10px 4px;max-height:90px;font-size:13px}.log{padding:10px}.msg{max-width:86%;font-size:15px}.tfoot{padding:9px 10px}.scroll{inset:104px 0 0 0}.card{padding:22px 18px}}
 @media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition:none!important}}
 
 .card.talk{padding:0}
@@ -199,35 +199,35 @@ const DATA={
    ['제2조 (존속기간)','임대차 기간은 인도일로부터 2년으로 한다.'],
    ['제3조 (용도 변경 및 전대)','임차인은 임대인의 동의 없이 용도를 변경하거나 전대할 수 없다.']],
   clauses:[
-   {id:'s1',risk:true,text:'퇴실 시 임차인은 도배·장판·조명 등 실내 전체를 새로 교체하여 원상복구하며, 사용 정도와 무관하게 그 비용 전액을 부담한다.',
-    check:'‘전체’, ‘전액’, ‘사용 정도와 무관’이라는 표현이 평범한 생활 흔적까지 포함하는지 살펴보세요.',
+   {id:'s1',risk:true,text:'퇴실 시 임차인은 입주 당시 상태로 원상복구하며, 도배·장판 등 마감재는 새 자재 기준으로 복구한다.',
+    check:'‘입주 당시 상태’와 ‘새 자재 기준’은 같은 말일까요? 이미 낡은 도배·장판도 새것 값으로 물어줘야 하는지 생각해 보세요.',
     ask:'아, 그건 옛날부터 쓰던 문구예요. 나갈 때 집 깨끗하게만 해주시면 되는데, 뭐 그런 걸 다 따지세요?',
-    learn:'원상복구 범위가 ‘전체·전액’으로 넓게 적혀 있으면 통상적인 사용에 따른 마모까지 부담하게 될 수 있어요. 범위를 구체적으로 한정했는지 확인해 보세요.',
+    learn:'‘입주 당시 상태’라고 해 놓고 ‘새 자재 기준’으로 복구하게 하면, 오래 써서 낡은 부분까지 새것 값으로 부담하게 될 수 있어요. 통상적인 마모는 제외하고 고의·과실 훼손으로 범위를 한정했는지 확인해 보세요.',
     fix:{delete:{ok:false,say:'원상복구 조항을 아예 빼는 건 곤란해요. 집은 돌려받아야죠.'},
          modify:{ok:true,say:'음… 고의나 과실로 망가진 것만이라면 뭐, 알겠어요.',newText:'퇴실 시 임차인은 고의 또는 과실로 생긴 훼손에 한하여 원상복구하며, 통상적인 사용에 따른 마모는 제외한다.'},
          explain:{ok:true,say:'사실 도배는 새로 해야 다음 분 받기 편해서요…',reveal:'→ 임대인 사정이 이유일 수 있어요. 범위를 수정으로 요청해 보세요.'}}},
    {id:'s2',risk:false,text:'임차인이 반려동물을 키우려는 경우 사전에 임대인과 협의한다.',
     check:'금지가 아니라 ‘사전 협의’로 되어 있어요. 이 문장이 일방적 조건인지 읽어 보세요.',ask:'동물 키우시게요? 미리 말만 해주세요, 괜찮아요.',learn:'사전 협의 방식의 일반적인 조항이에요.'},
-   {id:'s3',risk:true,text:'임대인은 건물 점검을 위해 필요시 사전 통보 없이 임차 주택에 출입할 수 있다.',
-    check:'‘사전 통보 없이’ 출입하는 상황이 생활에 어떤 영향을 줄지 생각해 보세요.',
+   {id:'s3',risk:true,text:'임대인은 시설 점검과 차기 임차 희망자 안내를 위해 임차 주택에 출입할 수 있으며, 임차인은 시간과 상관없이 이에 협조한다.',
+    check:'출입 ‘전’에 알리는 절차가 이 문장 어디에 있나요? ‘시간과 상관없이’ 협조한다는 말이 생활에 어떤 영향을 줄지 생각해 보세요.',
     ask:'점검은 가끔 들러서 보는 거예요. 내 집인데 확인은 해야죠~ 그때그때 문 열고 들어갈게요.',
-    learn:'거주 중인 집에 사전 통보 없이 출입하는 조건은 사생활과 충돌할 수 있어요. 통보 시점과 동의 절차를 명확히 하면 좋아요.',
+    learn:'통지 절차 없이 ‘시간과 상관없이’ 협조하라는 문장은 사실상 언제든 들어올 수 있다는 뜻이 돼 사생활과 충돌할 수 있어요. 통보 시점과 동의 절차를 명확히 하면 좋아요.',
     fix:{delete:{ok:false,say:'점검도 못 하게요? 그럼 불안해서 못 빌려드려요.'},
          modify:{ok:true,say:'알겠어요, 그럼 하루 전에 문자는 드릴게요.',newText:'임대인은 건물 점검이 필요한 경우 최소 24시간 전에 임차인에게 통보하고 동의를 받아 출입할 수 있다.',add:'임대인은 출입 시 사유와 시간을 문자로 남긴다.'},
          explain:{ok:true,say:'배관이나 누수 때문이에요. 급하면 바로 들어가야 하잖아요.',reveal:'→ 긴급 상황과 평소를 구분해 적도록 요청할 수 있어요.'}}},
-   {id:'s4',risk:true,text:'관리비는 월 15만원으로 하며, 포함 항목은 임대인이 별도로 정한다.',
-    check:'문서에 ‘무엇이 포함되는지’가 적혀 있나요? 메시지의 설명과 비교해 보세요.',
-    ask:'관리비요? 인터넷이랑 청소 포함이에요. 그건 말로 한 거고, 항목은 제가 알아서 정리해 둘게요.',
-    learn:'관리비 포함 항목을 문서에 적지 않으면 말로 들은 내용과 달라질 수 있어요. 항목을 서면으로 남기는지 확인해 보세요.',
+   {id:'s4',risk:true,text:'관리비는 월 15만원으로 하며, 세부 항목은 건물 관리 규정에 따른다.',
+    check:'‘건물 관리 규정’은 어디에 적혀 있나요? 메시지에서 들은 포함 항목이 이 문장에 있는지 비교해 보세요.',
+    ask:'관리비요? 인터넷이랑 청소 포함이에요. 그건 말로 한 거고, 세부 내용은 건물 규정대로 가요~',
+    learn:'포함 항목을 ‘관리 규정’에 맡기면 계약서에 없는 문서가 기준이 되고, 그 규정은 임대인이 바꿀 수 있어요. 들은 항목을 계약서에 직접 적었는지 확인해 보세요.',
     fix:{delete:{ok:false,say:'관리비를 빼면 안 되죠. 건물 유지비인데요.'},
          modify:{ok:true,say:'항목 적는 거야 어렵지 않죠. 인터넷, 공용전기, 청소 넣을게요.',newText:'관리비는 월 15만원으로 하며, 포함 항목은 인터넷·공용전기·청소로 하고 별첨 목록에 따른다.'},
          explain:{ok:true,say:'인터넷, 공용전기, 청소예요. 문자로도 보내드렸죠?',reveal:'→ 말·문자·문서가 일치하도록 계약서에 적자고 요청해 보세요.'}}},
    {id:'s5',risk:false,text:'계약 종료 1개월 전까지 갱신 여부를 서면 또는 문자로 서로 통보한다.',
     check:'통보 시점과 방식이 양쪽에 동일하게 적용되는지 확인해 보세요.',ask:'네 그렇게 하시면 돼요. 서로 편하게요.',learn:'양쪽에 동일하게 적용되는 일반적인 통보 조항이에요.'},
-   {id:'s6',risk:true,text:'보증금은 계약 종료 후 다음 임차인이 입주하여 보증금을 지급한 때 반환한다.',
-    check:'보증금이 돌아오는 시점을 누가 결정하게 되는지 생각해 보세요.',
+   {id:'s6',risk:true,text:'보증금은 임차 주택의 명도 및 정산이 완료된 후 반환하며, 정산은 신규 임대차 개시일을 기준으로 한다.',
+    check:'‘정산’이 언제 끝나는지, ‘신규 임대차 개시일’이 누구 일정에 달려 있는지 생각해 보세요.',
     ask:'새 세입자 들어오면 바로 드릴게요. 보통 금방 구해져요. 걱정 마세요~',
-    learn:'보증금 반환 시점이 다음 임차인에게 달려 있으면 돌려받는 날을 정할 수 없게 돼요. 종료일 기준으로 적었는지 확인해 보세요.',
+    learn:'정산 기준일을 ‘신규 임대차 개시일’로 잡으면 보증금 반환 시점이 다음 임차인에게 달려, 돌려받는 날을 정할 수 없게 돼요. 종료일 기준으로 적었는지 확인해 보세요.',
     fix:{delete:{ok:true,say:'…알겠어요. 그럼 그 문장은 뺄게요. 대신 퇴실 확인은 철저히 합니다.'},
          modify:{ok:true,say:'종료일에 돌려드리는 걸로 하죠, 뭐.',newText:'보증금은 계약 종료일에 임차인의 퇴실과 동시에 반환한다.'},
          explain:{ok:true,say:'제가 목돈이 바로 있는 건 아니라서요…',reveal:'→ 임대인 사정과 상관없이 반환일이 정해져야 해요.'}}}
@@ -235,10 +235,10 @@ const DATA={
  messages:[
   {id:'m1',from:'박 중개사',t:'도윤님, 계약서 보내드렸어요! 특약은 다 형식적인 거라 크게 안 보셔도 돼요 ㅎㅎ',on:'start'},
   {id:'m2',from:'김정수 집주인',l:1,t:'보증금은 다음 세입자 들어오면 바로 드릴게요~ 걱정 마세요.',on:'start'},
-  {id:'m3',from:'김정수 집주인',l:1,t:'도배 장판은 나가실 때 싹 다 새로 해주셔야 해요. 전부 다요.',on:'s1'},
+  {id:'m3',from:'김정수 집주인',l:1,t:'도배 장판은 나가실 때 새 걸로 맞춰 주시면 돼요~ 그게 원상복구죠.',on:'s1'},
   {id:'m4',from:'김정수 집주인',l:1,t:'가끔 들러서 확인할게요. 연락은 따로 안 드려도 되죠?',on:'s3'},
   {id:'m5',from:'박 중개사',t:'관리비 15만원에 인터넷, 청소, 공용전기 다 포함이에요!',on:'s4'}],
- hints:['보증금, 퇴실 비용, 집 출입, 관리비처럼 ‘돈과 생활’에 직접 닿는 문장을 중심으로 읽어 보세요.','키워드: ‘다음 임차인’ · ‘전액’ · ‘사전 통보 없이’ · ‘별도로 정한다’','검토 포인트: 반환 시점이 누구에게 달려 있나? 원상복구 범위가 한정돼 있나? 출입 전 통지가 있나? 관리비 항목이 문서에 적혀 있나?'],
+ hints:['보증금, 퇴실 비용, 집 출입, 관리비처럼 ‘돈과 생활’에 직접 닿는 문장을 중심으로 읽어 보세요.','키워드: ‘새 자재 기준’ · ‘시간과 상관없이’ · ‘관리 규정’ · ‘신규 임대차 개시일’','검토 포인트: 반환 시점이 누구에게 달려 있나? 원상복구 범위가 한정돼 있나? 출입 전 통지가 있나? 관리비 항목이 문서에 적혀 있나?'],
  guide:[
   ['보증금 반환','보증금을 언제, 어떤 조건에서 돌려받는지 문서에 적혀 있는지 확인해요. 반환 시점이 제3자의 사정에 달려 있다면 한 번 더 살펴보세요.'],
   ['원상복구','퇴실 시 되돌려야 하는 범위예요. 통상적인 사용에 따른 마모와 고의·과실에 의한 훼손을 구분해 적었는지 확인해 보세요.'],
@@ -248,9 +248,9 @@ const DATA={
   ['확정일자·전입신고','보증금을 보호하는 데 도움이 되는 절차로 알려져 있어요. 구체적 요건은 공공기관과 전문가에게 확인하세요.']],
  moods:{neutral:'평온',anxious:'불안',confused:'혼란',relieved:'안도',confident:'확신',exhausted:'피로'}
 };
-const KEYS={s1:'사용 정도와 무관하게 그 비용 전액을 부담한다.',s3:'사전 통보 없이',s4:'포함 항목은 임대인이 별도로 정한다.',s6:'다음 임차인이 입주하여 보증금을 지급한 때'};DATA.contract.clauses.forEach(c=>c.key=KEYS[c.id]||'');
+const KEYS={s1:'마감재는 새 자재 기준으로 복구한다.',s3:'시간과 상관없이 이에 협조한다.',s4:'건물 관리 규정에 따른다.',s6:'정산은 신규 임대차 개시일을 기준으로 한다.'};DATA.contract.clauses.forEach(c=>c.key=KEYS[c.id]||'');
 /* ===== STATE ===== */
-const S={sg:{held:0,me:0,them:0,busy:0},hp:5,pd:{},h:{},scr:'intro',sel:[],mood:DATA.player.mood,chg:false,popup:null,phone:null,unlocked:[],read:{},hint:0,neg:{},talk:{},note:'',z:1,dlg:{mode:'hub',text:DATA.landlord.line},say:'',decision:null,accepted:false,q:''};
+const S={sg:{held:0,me:0,them:0,busy:0},hp:5,pat:5,patNote:0,pd:{},h:{},scr:'intro',sel:[],mood:DATA.player.mood,chg:false,popup:null,phone:null,unlocked:[],read:{},hint:0,neg:{},talk:{},note:'',z:1,dlg:{mode:'hub',text:DATA.landlord.line},say:'',decision:null,accepted:false,q:''};
 const C=id=>DATA.contract.clauses.find(c=>c.id===id);
 const $=s=>document.querySelector(s);
 function mood(m){if(S.mood!==m){S.mood=m;S.chg=true}}
@@ -335,8 +335,8 @@ function penB(el){const rs=el?[...el.getClientRects()]:[];if(!rs.length)return;s
 /* ===== 협상 데이터 (대사·합의 문구는 여기서 수정) ===== */
 const TALK={
  s1:{open:'원상복구요? 그거 다들 넣는 문구인데… 어떻게 바꾸자는 거예요?',
-  why:['‘전체’, ‘전액’은 어떤 이유로 넣으신 거예요?','솔직히 도배는 새로 해야 다음 분 받기 편해서요…','집주인의 걱정: 다음 세입자를 받을 때의 집 상태'],
-  reason:['살면서 자연히 생기는 마모까지 전액 부담하는 건 범위가 너무 넓어요.','음… 그냥 살면서 생기는 것까지 다 받겠다는 건 아니긴 한데.'],
+  why:['‘새 자재 기준’은 어떤 이유로 넣으신 거예요?','솔직히 도배는 새로 해야 다음 분 받기 편해서요…','집주인의 걱정: 다음 세입자를 받을 때의 집 상태'],
+  reason:['이미 낡은 도배까지 새 걸로 맞추면, 살면서 생기는 마모까지 제가 다 부담하는 거라 너무 넓어요.','음… 그냥 살면서 생기는 것까지 다 받겠다는 건 아니긴 한데.'],
   care:['대신 입주할 때 사진을 남기고, 제가 망가뜨린 건 책임지고 고칠게요.','그렇게까지 해주면 저도 크게 걱정할 건 없죠.'],
   full:'고의나 과실로 망가뜨린 부분만 원상복구하고, 통상적인 마모는 제외한다고 적어 주세요.',
   mid:'그럼 도배 비용만 반반 부담하는 건 어떨까요?',
@@ -345,7 +345,7 @@ const TALK={
   bad:['delete','이 조항은 통째로 빼 주세요.'],
   re:{full:/고의|과실|마모|훼손|손상|파손|망가|생활 ?흔적|자연/,mid:/반반|절반|반씩|청소비|정액|상한|한도|일부|도배(만|값|비)/,reason:/과해|과도|부담|너무|넓|애매|분쟁|억울|당연|기준|살다 ?보면|전액/,care:/사진|책임|깨끗|고칠|고쳐|수리|약속|이해|대신/},midFirst:1},
  s3:{open:'출입 조항이요? 내 집 점검하겠다는 건데, 뭐가 걸려요?',
-  why:['점검은 주로 어떤 때 하시는 거예요?','배관이나 누수 때문이죠. 급하면 바로 들어가야 하잖아요.','집주인의 걱정: 누수 같은 긴급 상황 대응'],
+  why:['점검은 주로 어떤 때 하시는 거예요?','배관이나 누수 때문이죠. 다음 분께 집 보여 드릴 때도 있고요.','집주인의 걱정: 누수 대응과 다음 세입자 안내'],
   reason:['혼자 사는 집이라, 모르는 사이에 누가 들어오면 불안하고 사생활도 걱정돼요.','입장 바꿔 생각하면… 그렇긴 하겠네요.'],
   care:['누수처럼 급한 일은 연락만 주시면 바로 협조할게요.','급할 때 협조해 준다면야, 평소엔 굳이 불쑥 갈 일 없죠.'],
   full:'긴급한 경우가 아니면 최소 24시간 전에 알리고, 제 동의를 받아 출입하는 걸로 해 주세요.',
@@ -365,7 +365,7 @@ const TALK={
   bad:['verbal','말씀하신 거 믿을게요. 문구는 그대로 두죠.'],
   re:{full:/(항목|내역|포함|인터넷|청소|전기).*(적|써|쓰|명시|기재|넣)|(계약서|특약|서면|문서)에?.*(적|써|쓰|명시|기재|넣)|별첨/,mid:/문자|메시지|카톡|영수증|목록.*보내/,reason:/말로|말씀|기억|다르|다를|헷갈|애매|불명확|분쟁|곤란|증거|기록|확실/,care:/그대로만|들은|새 ?조건|추가.*아니|어렵지|서로|이해/}},
  s6:{open:'보증금이요? 새 세입자 들어오면 바로 드린다니까요.',
-  why:['새 세입자가 들어와야 돌려주시는 이유가 있어요?','제가 목돈이 바로 있는 건 아니라서요…','집주인의 사정: 반환할 목돈 마련'],
+  why:['정산을 신규 임대차 개시일에 맞추는 이유가 있어요?','제가 목돈이 바로 있는 건 아니라서요…','집주인의 사정: 반환할 목돈 마련'],
   reason:['저도 다음 집 보증금을 내야 해서, 돌려받는 날짜가 정해져 있어야 해요.','그건 그렇죠… 이사 날짜가 걸려 있으면.'],
   care:['퇴실 날짜는 미리 알려드릴게요. 자금 준비하실 시간은 충분할 거예요.','미리 알려주면 저도 준비할 수 있죠.'],
   full:'계약 종료일에 퇴실하면서 바로 돌려받는 걸로 바꿔 주세요.',
@@ -379,7 +379,9 @@ const PM=()=>DATA.pmax||5;
 const esc=t=>t.replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
 const agreed=n=>!!n&&(n.st==='modified'||n.st==='deleted');
 const solved=c=>agreed(S.neg[c.id])&&!S.neg[c.id].partial;
-function talkOf(id){return S.talk[id]=S.talk[id]||{log:[['them',TALK[id].open]],p:PM(),used:{},why:0,ok:0,counter:0,deal:null,end:0,busy:0,draft:''}}
+function talkOf(id){if(!S.talk[id]){const k=S.talk[id]={log:[['them',TALK[id].open]],used:{},why:0,ok:0,counter:0,deal:null,end:0,busy:0,draft:''};
+  if(S.pat<=0){k.counter=1;k.log.push(['them','더는 길게 못 해요. 제 절충안이 마지막이에요.'],['sys','인내심이 바닥나서 집주인이 마지막 제안만 해요'])}}
+  return S.talk[id]}
 /* 직접 입력한 말의 의도 파악 (키워드 방식) */
 function intents(id,x){const T=TALK[id],r=T.re,t=x.trim(),o={};
  if(/시발|씨발|ㅅㅂ|병신|꺼져|사기꾼/.test(t))return{rude:1};
@@ -394,7 +396,7 @@ function intents(id,x){const T=TALK[id],r=T.re,t=x.trim(),o={};
  if(!o.act&&!o.reason&&!o.care&&/^(네|넵|좋아|좋습|알겠|그렇게|그럼 ?그|동의|수락|오케이|ok)/i.test(t))o.act='accept';
  return o}
 /* 집주인의 반응 */
-function react(id,o){const c=C(id),T=TALK[id],k=talkOf(id),them=t=>k.log.push(['them',t]),sys=t=>k.log.push(['sys',t]),cost=n=>{k.p=Math.max(0,k.p-n);mood('anxious')};
+function react(id,o){const c=C(id),T=TALK[id],k=talkOf(id),them=t=>k.log.push(['them',t]),sys=t=>k.log.push(['sys',t]),cost=n=>{S.pat=Math.max(0,S.pat-n);mood('anxious');if(!S.patNote){S.patNote=1;sys('인내심은 다른 특약 협상에도 이어져요')}};
  const full={type:'full',st:'modified',text:c.fix.modify.newText,add:c.fix.modify.add};
  if(id==='s3')full.text+=' 다만 누수·화재 등 긴급한 경우에는 즉시 알리고 출입할 수 있다.';
  const mid={type:'mid',st:'modified',text:T.midText,partial:true};
@@ -415,8 +417,8 @@ function react(id,o){const c=C(id),T=TALK[id],k=talkOf(id),them=t=>k.log.push(['
   else if(o.reason||o.care){them('그 얘기는 아까 들었어요. 그래서 어떻게 바꾸자는 거예요?')}
   else{them('음? 그래서 계약서를 어떻게 하자는 거예요?');sys('이유를 묻거나, 근거를 말하거나, 바꿀 문구를 구체적으로 말해 보세요.')}}
  if(k.deal&&k.deal.type!=='verbal')mood('relieved');
- if(!k.deal&&k.p<=0){k.counter=1;them('더는 길게 못 해요. 제 절충안이 마지막이에요. 아니면 원래 문구대로 갑시다.');sys('인내심이 바닥났어요')}}
-const oface=k=>k.end||k.p<=0?'angry':k.deal||k.p>2?'smile':'annoyed';
+ if(!k.deal&&S.pat<=0){k.counter=1;them('더는 길게 못 해요. 제 절충안이 마지막이에요. 아니면 원래 문구대로 갑시다.');sys('인내심이 바닥났어요')}}
+const oface=k=>k.end||S.pat<=0?'angry':k.deal||S.pat>2?'smile':'annoyed';
 const bubble=(m,i,fresh)=>`<div class="msg ${m[0]} ${fresh?'new':''}">${m[1]}</div>`;
 const typing='<div class="msg them typing" aria-label="집주인이 입력 중"><i></i><i></i><i></i></div>';
 const avatar=m=>`url("data:image/svg+xml,${encodeURIComponent(owner(m,1))}")`;
@@ -425,13 +427,13 @@ function talkAct(id){const k=talkOf(id),c=C(id),T=TALK[id],q=a=>`onclick="G.pick
  if(k.end)return `<div class="deal warn"><b>협상 결렬</b><p>이 특약은 원래 문구로 남았어요.</p><div class="btns"><button class="pri" onclick="G.popup(null)">계약서로 돌아가기</button></div></div>`;
  if(k.deal){const d=k.deal,v=d.type==='verbal';
   return `<div class="deal ${v?'warn':''}"><b>${v?'말로만 하는 약속':'합의안: 적기 전에 확인하세요'}</b><p>${v?'계약서 문구는 <b>바뀌지 않고</b> 말로만 약속하게 돼요.':d.type==='delete'?`<del>${c.text}</del> (조항 삭제)`:d.text+(d.add?'<br>추가: '+d.add:'')}</p><div class="btns"><button class="pri" onclick="G.seal()">${v?'그대로 두기':'이 문구로 계약서에 적기'}</button><button onclick="G.redo()">다시 얘기하기</button></div></div>`}
- if(k.p<=0)return `<div class="deal warn"><b>마지막 제안</b><p>${T.midText}</p><div class="btns"><button class="pri" onclick="G.last(1)">받아들이기</button><button onclick="G.last(0)">거절하기</button></div></div>`;
+ if(S.pat<=0)return `<div class="deal warn"><b>마지막 제안</b><p>${T.midText}</p><div class="btns"><button class="pri" onclick="G.last(1)">받아들이기</button><button onclick="G.last(0)">거절하기</button></div></div>`;
  const o=[];if(!k.used.why)o.push(['why',T.why[0]]);if(!k.used.reason)o.push(['reason',T.reason[0]]);if(k.why&&!k.used.care)o.push(['care',T.care[0]]);
- o.push(['mid',T.mid],['full',T.full],['bad',T.bad[1]]);if(k.counter)o.push(['accept','좋아요, 말씀하신 절충안으로 할게요.']);
+ o.push(k.counter?['accept','좋아요, 말씀하신 절충안으로 할게요.']:['mid',T.mid],['full',T.full],['bad',T.bad[1]]);
  return `<div class="opts">${o.map(x=>`<button ${q(x[0])}>${x[1]}</button>`).join('')}</div>`}
-function talkView(id){const k=talkOf(id),c=C(id),n=DATA.contract.clauses.indexOf(c)+1,done=k.end||k.deal||k.p<=0,m=oface(k);
+function talkView(id){const k=talkOf(id),c=C(id),n=DATA.contract.clauses.indexOf(c)+1,done=k.end||k.deal||S.pat<=0,m=oface(k);
  return `<div class="dim" ${S.popup.pop?'':'style="animation:none"'} onclick="if(event.target===this)G.popup(null)"><div class="card talk" data-id="${id}" style='--av:${avatar(m).replace(/'/g,'%27')}' data-face="${m}">
- <div class="th1"><span class="av"></span><div class="who"><b>${DATA.landlord.name}</b><div class="pat">인내심<div class="hpbar" id="tpat"><i style="width:${k.p/PM()*100}%"></i></div></div></div><button onclick="G.popup(null)">잠시 멈추기</button></div>
+ <div class="th1"><span class="av"></span><div class="who"><b>${DATA.landlord.name}</b><div class="pat" title="인내심은 모든 특약 협상이 함께 써요">인내심<div class="hpbar" id="tpat"><i style="width:${S.pat/PM()*100}%"></i></div><span id="tpn">${S.pat}/${PM()}</span></div></div><button onclick="G.popup(null)">잠시 멈추기</button></div>
  <div class="cl"><b>특약 ${n}</b> ${c.text}</div>
  <div class="log" id="log" aria-live="polite">${k.log.map((x,i)=>bubble(x,i)).join('')}${k.busy?typing:''}</div>
  <div class="tfoot ${done?'done':''} ${k.busy?'busy':''}"><div id="tact">${talkAct(id)}</div><div class="say"><input id="sayin" maxlength="120" autocomplete="off" placeholder="직접 말하기 (예: 왜 그런 조건이에요?)" value="${esc(k.draft)}" oninput="G.draft(this.value)" onkeydown="if(event.key==='Enter'&&!event.isComposing)G.send()"><button class="pri" onclick="G.send()">보내기</button></div></div></div></div>`}
@@ -441,10 +443,10 @@ function paintTalk(){const id=S.popup&&S.popup.talk,w=$('.talk');if(!id||!w||w.d
  const t=log.querySelector('.typing');if(t)t.remove();
  for(let i=log.children.length;i<k.log.length;i++)log.insertAdjacentHTML('beforeend',bubble(k.log[i],i,1));
  if(k.busy)log.insertAdjacentHTML('beforeend',typing);
- foot.classList.toggle('busy',!!k.busy);foot.classList.toggle('done',!!(k.end||k.deal||k.p<=0));
+ foot.classList.toggle('busy',!!k.busy);foot.classList.toggle('done',!!(k.end||k.deal||S.pat<=0));
  if(!k.busy){const a=talkAct(id);if(act.dataset.html!==a){act.innerHTML=a;act.dataset.html=a}}
  if(w.dataset.face!==m){w.dataset.face=m;w.style.setProperty('--av',avatar(m))}
- $('#tpat i').style.width=k.p/PM()*100+'%';$('#sayin').value=k.draft;
+ $('#tpat i').style.width=S.pat/PM()*100+'%';$('#tpn').textContent=S.pat+'/'+PM();$('#sayin').value=k.draft;
  const s=$('.status'),x=document.createElement('div');x.innerHTML=topbar();if(s&&s.innerHTML!==x.firstElementChild.innerHTML)s.innerHTML=x.firstElementChild.innerHTML;
  log.scrollTo({top:log.scrollHeight,behavior:'smooth'})}
 function phoneObj(){return '';if(S.phone)return '';const u=S.unlocked.filter(i=>!S.read[i]).length;
@@ -501,7 +503,7 @@ const TUT=[
  ['.clause','1. 의심스러운 구절에 형광펜','특약에서 걸리는 구절을 누르거나 드래그하면 형광펜이 칠해져요. 다시 누르면 지워져요.'],
  ['#phw','2. 단서는 휴대폰에','중개사와 집주인의 메시지가 와요. 계약서와 말이 다른지 비교해 보세요. 모르는 말은 용어 사전, 막히면 힌트를 쓰면 돼요.'],
  ['.status','3. 체력을 지켜요','엉뚱한 곳에 칠하면 체력이 줄어요. 0이 되면 처음부터 다시 해야 해요.'],
- ['.left','4. 다 찾았으면 대화로','검토 마치고 집주인과 대화를 누르면 협상이 시작돼요. 고칠 조항을 정했다면 합의한 뒤 인감도장을 찍어요.']];
+ ['.left','4. 다 찾았으면 대화로','검토 마치고 집주인과 대화를 누르면 협상이 시작돼요. 고칠 조항을 정했다면 합의한 뒤 인감도장을 찍어요. 집주인의 인내심은 모든 협상이 함께 써요.']];
 function tut(n){const old=document.getElementById('tut');if(old)old.remove();S.tn=null;
  const pp=$('#paper');
  if(n>=TUT.length){S.tutDone=1;if(pp)pp.scrollTop=0;return}
@@ -520,12 +522,12 @@ const photos={};let topZ=12;
 Object.values(PICS).forEach(p=>{new Image().src=p.src});
 function addPhoto(id){
  if(photos[id])return;
- const d=PICS[id],p=document.createElement('div'),pa=$('.paper'),r=pa?pa.getBoundingClientRect():{right:innerWidth/2},w=Math.min(190,innerWidth*.46);
+ const d=PICS[id],p=document.createElement('div'),pa=$('.paper'),r=pa?pa.getBoundingClientRect():{right:innerWidth/2},w=Math.min(280,innerWidth*.52);
  p.className='photo';
  p.innerHTML=`<div class="pic"><img src="${d.src}" alt="${d.cap}" draggable="false"></div>`;
  p.style.width=w+'px';
  p.style.left=Math.min(innerWidth-w-16,r.right+24)+'px';
- p.style.top=Math.max(90,Math.min(innerHeight-w-140,150))+'px';
+ p.style.top=Math.max(80,Math.min(innerHeight-w-190,140))+'px';
  p.style.transform=`rotate(${d.rot}deg)`;
  p.onpointerdown=e=>{
   p.setPointerCapture(e.pointerId);
@@ -544,7 +546,7 @@ function addPhoto(id){
 
 function openPhoto(src,id){
  if(document.querySelector('.lb'))return;
- const d=PICS[id],r=src.getBoundingClientRect(),W=Math.min(620,innerWidth*.9,(innerHeight-90)*.84),ov=document.createElement('div'),b=document.createElement('div'),h=document.createElement('div');
+ const d=PICS[id],r=src.getBoundingClientRect(),W=Math.min(780,innerWidth*.92,(innerHeight-70)*.86),ov=document.createElement('div'),b=document.createElement('div'),h=document.createElement('div');
  ov.className='lb';h.className='lbhint';h.textContent='아무 곳이나 누르면 내려놓아요';
  b.className='photo big';b.style.width=W+'px';b.innerHTML=`<div class="pic"><img src="${d.src}" alt="${d.cap}" draggable="false"></div>`;
  document.body.append(ov,b,h);
@@ -600,9 +602,9 @@ const G={
   const text=a==='full'||a==='mid'?T[a]:T[a][0];
   G.turn(text,a==='why'?{why:1}:a==='full'||a==='mid'?{act:a}:{[a]:1})},
  send(){const id=S.popup.talk,k=talkOf(id),t=k.draft.trim();if(!t||k.busy)return;k.draft='';G.turn(esc(t),intents(id,t),1)},
- turn(text,o,typed){const id=S.popup.talk,k=talkOf(id),g=S.gen||0;if(k.busy||k.deal||k.end||k.p<=0)return;k.busy=1;k.log.push(['me',text]);paintTalk();
+ turn(text,o,typed){const id=S.popup.talk,k=talkOf(id),g=S.gen||0;if(k.busy||k.deal||k.end||S.pat<=0)return;k.busy=1;k.log.push(['me',text]);paintTalk();
   setTimeout(()=>{if((S.gen||0)!==g)return;k.busy=0;react(id,o);if(S.popup&&S.popup.talk===id){paintTalk();if(typed)$('#sayin').focus({preventScroll:true})}},750)},
- redo(){const k=talkOf(S.popup.talk);k.deal=null;k.log.push(['sys','합의안을 보류하고 다시 이야기해요.']);if(k.p<=0)k.counter=1;paintTalk()},
+ redo(){const k=talkOf(S.popup.talk);k.deal=null;k.log.push(['sys','합의안을 보류하고 다시 이야기해요.']);if(S.pat<=0)k.counter=1;paintTalk()},
  last(yes){const id=S.popup.talk,k=talkOf(id);if(yes){k.deal={type:'mid',st:'modified',text:TALK[id].midText,partial:true};return G.seal()}k.end=1;S.neg[id]={st:'failed'};mood('exhausted');paintTalk()},
  seal(){const id=S.popup.talk,k=talkOf(id),d=k.deal;if(!d)return;S.neg[id]={st:d.st,text:d.text,add:d.add,partial:d.partial};S.popup=null;
   if(d.st==='verbal'){k.deal=null;mood('anxious');toast('문구는 그대로 두고 말로만 약속했어요');return render()}
@@ -622,7 +624,7 @@ const G={
   later(1800,()=>{putDown();render();$('#paper').style.overflowY='hidden'});
   later(2400,()=>{S.sg.them=1;const l=$('#sl1');l.innerHTML=seal(DATA.landlord.short);l.classList.add('stamp');sfx(STAMP,1)});
   later(3700,()=>{S.sg.busy=0;S.decision='proceed';S.phone=null;S.popup='result';render()})},
- reset(){putDown();clearPhotos();Object.assign(S,{sg:{held:0,me:0,them:0,busy:0},gen:(S.gen||0)+1,q2:[],last:'home',hp:5,pd:{},nm:0,h:{},scr:S.stage?'profile':'intro',sel:[],mood:DATA.player.mood,popup:null,phone:null,unlocked:[],read:{},hint:0,neg:{},talk:{},note:'',z:1,say:'',decision:null,accepted:false,q:'',dlg:{mode:'hub',text:DATA.landlord.line}});render()}
+ reset(){putDown();clearPhotos();Object.assign(S,{sg:{held:0,me:0,them:0,busy:0},gen:(S.gen||0)+1,q2:[],last:'home',hp:5,pat:PM(),patNote:0,pd:{},nm:0,h:{},scr:S.stage?'profile':'intro',sel:[],mood:DATA.player.mood,popup:null,phone:null,unlocked:[],read:{},hint:0,neg:{},talk:{},note:'',z:1,say:'',decision:null,accepted:false,q:'',dlg:{mode:'hub',text:DATA.landlord.line}});render()}
 };
 function render(){const p=$('#paper'),y=p?p.scrollTop:0;
  $('#app').dataset.s=S.scr;$('#app').innerHTML=screen()+popupView();if(S.scr!=='review')document.querySelectorAll('.pen').forEach(e=>e.remove());renderPhone();
@@ -635,7 +637,7 @@ function onSel(){if(S.scr!=='review')return;const sl=getSelection();if(!sl||sl.i
 /* ===== 스테이지 목록 (새 스테이지는 아래 형식으로 추가하세요) ===== */
 const STAGES=[];
 /* STAGE 01 은 위쪽 DATA / TALK / PICS 를 그대로 사용 */
-DATA.labels={s1:['원상복구','범위가 ‘전체·전액’'],s3:['집 출입','사전 통보 없음'],s4:['관리비','포함 항목 불명확'],s6:['보증금 반환','반환일이 새 세입자에 의존']};
+DATA.labels={s1:['원상복구','‘새 자재 기준’ 복구'],s3:['집 출입','‘시간과 상관없이’ 출입 협조'],s4:['관리비','포함 항목이 ‘관리 규정’에 맡겨짐'],s6:['보증금 반환','정산 기준이 새 임대차 개시일']};
 STAGES.push({DATA:Object.assign({},DATA),TALK:Object.assign({},TALK),PICS:Object.assign({},PICS)});
 
 /* ===================================================================
@@ -654,44 +656,35 @@ const D2={
    ['제2조 (존속기간)','임대차 기간은 인도일로부터 2년으로 한다.'],
    ['제3조 (용도 변경 및 전대)','임차인은 임대인의 동의 없이 용도를 변경하거나 전대할 수 없다.']],
   clauses:[
-   {id:'a1',risk:false,text:'월 차임은 매월 5일까지 임대인이 지정한 계좌로 이체하여 지급한다.',
-    check:'지급일과 방식이 구체적으로 적혀 있어요. 한쪽에만 불리한 조건이 숨어 있는지 읽어 보세요.',ask:'네, 5일까지 입금해 주시면 돼요~ 하루 이틀 늦어도 괜찮아요!',learn:'지급일과 방식이 분명한 일반적인 차임 조항이에요.'},
-   {id:'a2',risk:true,key:'고장 시 수리·교체 비용은 임차인이 부담한다.',text:'임대인이 제공하는 에어컨·세탁기 등 옵션 가전의 고장 시 수리·교체 비용은 임차인이 부담한다.',
-    check:'‘고장 시’ 비용을 누가 부담하는지 보세요. 메시지에서 들은 설명과 같은지 비교해 보세요.',
+   {id:'a2',risk:true,key:'인도 이후 발생하는 고장·파손의 수리·교체는 임차인이 처리한다.',text:'옵션 가전(에어컨·세탁기 등)은 입주 시 정상 작동 상태로 인도하며, 인도 이후 발생하는 고장·파손의 수리·교체는 임차인이 처리한다.',
+    check:'‘인도 이후 발생하는 고장’에 오래 써서 생기는 자연 고장도 들어가나요? 메시지에서 들은 설명과 비교해 보세요.',
     ask:'가전요? 다 새 거예요~ 고장 나면 제가 해 드린다니까요? 문서는 형식이에요!',
-    learn:'옵션 가전의 고장 책임이 임차인에게만 있으면 노후·자연 고장까지 부담할 수 있어요. 사용상 과실과 자연 고장을 구분했는지 확인해 보세요.',
+    learn:'‘정상 작동 상태로 인도’라는 좋은 말 뒤에 ‘이후 발생하는 모든 고장’을 임차인이 처리하게 하면 노후·자연 고장까지 떠안게 돼요. 사용상 과실과 자연 고장을 구분했는지 확인해 보세요.',
     fix:{delete:{ok:false,say:'가전 조항을 빼면 나중에 서로 곤란해요~ 그건 안 돼요.'},
          modify:{ok:true,say:'어머, 자연 고장은 제가 해 드리는 걸로 적죠 뭐~',newText:'옵션 가전의 자연 고장·노후로 인한 수리·교체 비용은 임대인이 부담하고, 임차인의 과실로 인한 고장은 임차인이 부담한다.'},
          explain:{ok:true,say:'수리비가 은근 들거든요…',reveal:'→ 자연 고장과 과실 고장을 나눠 적자고 요청해 보세요.'}}},
-   {id:'a3',risk:true,key:'임대인이 필요하다고 판단하는 경우',text:'월 차임은 임대인이 필요하다고 판단하는 경우 3개월 전에 통보하여 조정할 수 있다.',
-    check:'‘누가’ 필요하다고 판단하는지, 올리는 기준이나 한도가 적혀 있는지 보세요.',
+   {id:'a3',risk:true,key:'다만 세금·공과금·관리 비용 등 부담이 늘면 임대인은 3개월 전에 통보하고 조정할 수 있다.',text:'월 차임은 계약 기간 동안 동일하게 유지한다. 다만 세금·공과금·관리 비용 등 부담이 늘면 임대인은 3개월 전에 통보하고 조정할 수 있다.',
+    check:'앞 문장과 ‘다만’ 뒤 문장이 서로 같은 말인지, 올리는 기준이나 한도가 적혀 있는지 보세요.',
     ask:'월세요? 올릴 일 없어요~ 2년 내내 그대로예요! 문구만 그래요~',
-    learn:'차임 조정 기준이나 한도가 없으면 계약 중에도 부담이 달라질 수 있어요. 변경 사유와 기준을 문서로 확인해 보세요.',
+    learn:'‘동일하게 유지한다’ 뒤에 ‘다만’으로 예외를 달아 두면 기준·한도 없이 계약 중에도 월세가 오를 수 있어요. 예외 조건과 한도가 적혀 있는지 확인해 보세요.',
     fix:{delete:{ok:false,say:'조정 조항이 아예 없으면 저도 불안해서요~'},
          modify:{ok:true,say:'어머, 계약 기간엔 안 올리는 걸로 할게요~ 믿어 주시는 거죠?',newText:'월 차임은 계약 기간 중 변경하지 않으며, 갱신할 때 임대인과 임차인이 협의하여 정한다.'},
          explain:{ok:true,say:'세금이 오를 때가 있어서요…',reveal:'→ 기준과 한도, 협의 방식을 적자고 요청해 보세요.'}}},
    {id:'a4',risk:false,text:'임대차 종료 시 관리비와 공과금은 퇴실 전까지 정산하고 영수증을 교부한다.',
     check:'정산 시점과 증빙 방식이 적혀 있는지 확인해 보세요.',ask:'그럼요~ 영수증까지 챙겨 드려요!',learn:'정산 시점과 증빙을 함께 적은 일반적인 정산 조항이에요.'},
-   {id:'a5',risk:true,key:'잔여 기간 차임의 50%를 위약금으로 지급한다.',text:'임차인이 계약 기간 중 해지하는 경우 잔여 기간 차임의 50%를 위약금으로 지급한다.',
-    check:'해지하면 얼마를 내게 되는지 계산해 보세요. 메시지에서 한 말과도 비교해 보세요.',
+   {id:'a5',risk:true,key:'약정 손해액으로 잔여 기간 차임의 50%를 지급한다.',text:'임차인은 2개월 전 통보로 중도 해지할 수 있으며, 이 경우 약정 손해액으로 잔여 기간 차임의 50%를 지급한다.',
+    check:'‘약정 손해액’이 결국 얼마인지 계산해 보세요. 메시지에서 한 말과도 비교해 보세요.',
     ask:'위약금요? 안 받아요 안 받아~ 그냥 써 둔 거예요~',
-    learn:'중도 해지 위약금이 크면 이직·이사 같은 사정이 생겼을 때 부담이 커져요. 위약금 기준과 감면 조건을 확인해 보세요.',
+    learn:'‘약정 손해액’은 위약금의 다른 이름일 수 있어요. 해지는 할 수 있어도 남은 기간 차임의 절반을 내야 한다면 이직·이사 같은 사정이 생겼을 때 부담이 커져요. 금액 기준과 감면 조건을 확인해 보세요.',
     fix:{delete:{ok:false,say:'위약금을 아예 빼면 빈집 위험을 제가 다 지잖아요~'},
          modify:{ok:true,say:'어머, 두 달 전에 말만 해 주면 없는 걸로 하죠~',newText:'임차인이 계약 기간 중 해지하려면 2개월 전에 통보하며, 이 경우 위약금은 없다.'},
          explain:{ok:true,say:'빈집이 되면 걱정돼서요…',reveal:'→ 미리 알리면 위약금이 없도록 요청해 보세요.'}}},
    {id:'a6',risk:false,text:'임차인이 차임을 2기 이상 연속하여 연체하는 경우 임대인은 계약을 해지할 수 있다.',
     check:'‘연체’와 ‘해지’가 함께 있어 무섭게 보여도, 기준(2기 연속)이 구체적인지 먼저 살펴보세요.',ask:'그건 다들 쓰는 문구예요. 제때 내시면 아무 일 없어요~',learn:'연체 기준이 구체적으로 적힌 일반적인 해지 조항이에요. 겉보기에 센 문장이라도 기준과 범위를 먼저 확인해 보세요.'},
-   {id:'a7',risk:true,key:'어떠한 경우에도 반환하지 않는다.',text:'계약금 200만원은 계약 체결 후 어떠한 경우에도 반환하지 않는다.',
-    check:'‘어떠한 경우에도’에 집주인 사정이나 집의 문제로 계약이 안 되는 경우까지 들어가는지 보세요.',
-    ask:'계약금요? 안 하시게 되면 돌려드린다니까요~ 형식이에요!',
-    learn:'‘어떠한 경우에도’라는 표현은 임대인 사정이나 집의 문제까지 포함할 수 있어요. 반환 조건을 구분해 적었는지 확인해 보세요.',
-    fix:{delete:{ok:false,say:'계약금 조항이 없으면 저만 위험하죠~'},
-         modify:{ok:true,say:'어머, 집 쪽 문제면 당연히 돌려드리죠~',newText:'임대인의 사정 또는 임차 주택의 하자로 계약이 이행되지 않는 경우 계약금은 전액 반환한다.'},
-         explain:{ok:true,say:'다른 분 계약을 놓칠까 봐서요…',reveal:'→ 누구 사정인지에 따라 반환 조건을 나눠 적자고 요청해 보세요.'}}},
-   {id:'a8',risk:true,key:'사후에 통지한다.',text:'임대인은 임차 주택의 매매 또는 담보 제공 등 권리 변동이 있는 경우 임차인에게 사후에 통지한다.',
-    check:'‘사후에’는 일이 다 끝난 뒤라는 뜻이에요. 내 보증금과 어떤 관련이 있을지 생각해 보세요.',
+   {id:'a8',risk:true,key:'통지는 등기 완료 후 발송한다.',text:'임대인은 임차 주택의 매매·담보 제공 등 권리 변동 사실을 서면으로 통지하며, 통지는 등기 완료 후 발송한다.',
+    check:'통지를 ‘언제’ 보내는지 보세요. 등기가 끝난 뒤에 알게 된다면 내가 할 수 있는 일이 남아 있을까요?',
     ask:'집 팔 생각 없어요~ 그냥 형식이에요! 하나하나 따지시네~',
-    learn:'집의 소유나 담보 상태가 바뀌면 보증금에 영향을 줄 수 있어요. 변경 전에 알 수 있는지 확인해 보세요.',
+    learn:'‘서면으로 통지’라는 말에 안심해도 등기 완료 후에 보내면 이미 다 끝난 뒤예요. 집의 소유나 담보 상태가 바뀌면 보증금에 영향을 줄 수 있으니 변경 전에 알 수 있는지 확인해 보세요.',
     fix:{delete:{ok:false,say:'권리 변동 알림을 아예 빼면 이상하잖아요~'},
          modify:{ok:true,say:'어머, 미리 알려 드리는 걸로 하죠~ 그 정도는요!',newText:'임대인은 임차 주택의 매매 또는 담보 제공 등 권리 변동을 진행하기 전에 임차인에게 미리 통지한다.'},
          explain:{ok:true,say:'일이 급하게 바뀔 때가 있어서요…',reveal:'→ 변경 전에 알리도록 요청해 보세요.'}}},
@@ -705,19 +698,18 @@ const D2={
   {id:'p4',from:'최다정 집주인',l:1,t:'혹시 이직이든 뭐든 갑자기 나가시게 되면 말만 하세요~ 위약금 같은 건 안 받아요 ㅎㅎ',on:'start'},
   {id:'p5',from:'최다정 집주인',l:1,t:'관리비랑 공과금은 나갈 때 영수증이랑 같이 정산해 드릴게요~',on:'start'},
   {id:'p6',from:'문 중개사',t:'월세 조정 문구는 다들 넣는 거예요^^ 신경 쓰지 마세요!',on:'a3'},
-  {id:'p7',from:'최다정 집주인',l:1,t:'계약금은 그냥 형식이에요~ 계약 안 하게 되면 바로 돌려드려요!',on:'a7'},
   {id:'p8',from:'최다정 집주인',l:1,t:'집 팔 생각 전혀 없어요~ 그런 걱정은 접어 두세요!',on:'a8'}],
- hints:['말로 들은 약속과 문서에 적힌 문장을 나란히 놓고 비교해 보세요. 친절한 말일수록 문서와 다를 수 있어요. 메시지와 맞는 문장이 항상 위험한 건 아니에요.','키워드: ‘고장 시’ · ‘필요하다고 판단’ · ‘잔여 기간’ · ‘어떠한 경우에도’ · ‘사후에’','검토 포인트: 가전 수리비는 누가? 월세 조정 기준이 있나? 중도 해지 위약금은? 계약금은 언제 돌려받나? 집 권리 변동을 미리 알 수 있나?'],
+ hints:['말로 들은 약속과 문서에 적힌 문장을 나란히 놓고 비교해 보세요. 친절한 말일수록 문서와 다를 수 있어요. 메시지와 맞는 문장이 항상 위험한 건 아니에요.','키워드: ‘인도 이후’ · ‘다만’ · ‘약정 손해액’ · ‘등기 완료 후’','검토 포인트: 인도 이후 고장은 누가 고치나? ‘다만’ 뒤에 월세 조정 예외가 붙어 있나? 중도 해지 때 실제로 얼마를 내나? 집 권리 변동을 미리 알 수 있나?'],
  guide:[
   ['구두 약속','말로 들은 약속은 문서에 없으면 나중에 확인하기 어려울 수 있어요. 중요한 내용은 계약서나 문자로 남겼는지 확인해 보세요.'],
   ['중도 해지와 위약금','계약 기간 중 임차인이 해지할 때 무엇을 얼마나 내는지 적은 조항이에요. 기준과 감면 조건이 있는지 확인해 보세요.'],
-  ['계약금','계약을 약속하며 먼저 내는 돈이에요. 어떤 경우에 돌려받을 수 있는지 적혀 있는지 확인해 보세요.'],
+  ['약정 손해액','계약을 어겼을 때 내기로 미리 정해 둔 금액이에요. 위약금과 같은 효과를 낼 수 있어서 이름보다 금액과 기준을 확인해 보세요.'],
   ['차임(월세) 조정','계약 기간 중 월세를 바꿀 수 있는 조건이에요. 누가, 어떤 기준으로, 얼마까지 바꿀 수 있는지 확인해 보세요.'],
   ['권리 변동','집이 팔리거나 담보로 잡히는 등 소유·권리 상태가 바뀌는 일이에요. 보증금에 영향을 줄 수 있어 알림 시점을 확인해 보세요.'],
   ['수선 의무','설비가 고장 났을 때 누가 고치는지에 대한 약속이에요. 설비 종류별로 책임이 나뉘어 적혀 있는지 확인해 보세요.'],
   ['특약','기본 조항 외에 당사자가 추가로 합의하는 조건이에요. 눈에 덜 띄어도 효력이 있을 수 있어서 꼭 읽어야 해요.']],
  moods:DATA.moods,
- labels:{a2:['옵션 가전','고장 시 수리비를 임차인이 부담'],a3:['월 차임 조정','기준 없이 임대인이 판단'],a5:['중도 해지','잔여 차임의 50% 위약금'],a7:['계약금','어떤 경우에도 반환 안 함'],a8:['권리 변동','매매·담보를 사후에 통지']}
+ labels:{a2:['옵션 가전','인도 후 모든 고장을 임차인이 처리'],a3:['월 차임 조정','‘다만’ 뒤에 붙은 조정 예외'],a5:['중도 해지','‘약정 손해액’ 명목의 잔여 차임 50%'],a8:['권리 변동','통지가 등기 완료 후에 발송됨']}
 };
 const T2={
  a2:{open:'어머, 가전이요? 다 새 거라 고장 날 일 없어요~ 뭐가 걱정이세요?',
@@ -741,7 +733,7 @@ const T2={
   bad:['verbal','알겠어요, 올리지 않으신다는 말씀 믿을게요.'],
   re:{full:/(계약|기간).*(중|동안|내내).*(올리|인상|변경|그대로|고정)|올리지|인상.*(안|없|금지)|고정|갱신.*협의/,mid:/퍼센트|%|한도|상한|1 ?년에 ?한 ?번|연 ?\d|이내/,reason:/기준|불안|문서|계약서|말씀|약속|2 ?년|이년|달라|다르|헷갈/,care:/협의|의논|상의|큰 ?비용|이해|서로/}},
  a5:{open:'어머, 위약금이요? 나가실 일 있으면 말만 하세요~ 안 받을 거예요!',
-  why:['위약금 50%는 어떤 기준이에요?','빈집으로 오래 두면 제가 손해라서요… 보통 그 정도는 걸어 두거든요.','집주인의 걱정: 공실 기간의 손해'],
+  why:['‘약정 손해액’ 50%는 어떤 기준이에요?','빈집으로 오래 두면 제가 손해라서요… 보통 그 정도는 걸어 두거든요.','집주인의 걱정: 공실 기간의 손해'],
   reason:['직장 때문에 이사할 수도 있는데, 남은 기간의 절반을 내는 건 부담이 너무 커요.','어머, 그건 좀 크긴 하네요.'],
   care:['나가게 되면 두 달 전에 알리고, 새 세입자 구하는 것도 도울게요.','그렇게 도와주면 저도 손해 볼 게 없죠~'],
   full:'두 달 전에 미리 알리면 위약금 없이 해지할 수 있다고 적어 주세요.',
@@ -750,18 +742,8 @@ const T2={
   midText:'임차인이 중도 해지하는 경우 위약금은 월 차임 1개월분으로 한다.',
   bad:['verbal','안 받으신다니 믿을게요.'],
   re:{full:/(2|두|이) ?(개월|달) ?(전)|두달|위약금.*(없|면제|빼|삭제)|위약금 ?없이/,mid:/(1|한) ?(개월|달) ?분|한 ?달 ?치|일부|줄|감액|낮/,reason:/부담|너무|크|과|절반|직장|이직|이사|근무|갑자기|불안/,care:/두 ?달|미리|알리|새 ?(세입자|임차인)|구하|도울|도와|협조|이해/}},
- a7:{open:'계약금요? 그건 형식이에요~ 안 하시게 되면 돌려드린다니까요?',
-  why:['계약금을 안 돌려주시는 이유가 있어요?','다른 분 계약을 못 받는 동안 기다려야 하니까요… 그래서 그렇게 적었어요.','집주인의 사정: 계약 후 공실 기간 동안 다른 임차인을 받지 못함'],
-  reason:['집에 하자가 있거나 서류에 문제가 생겨도 못 돌려받는다면 너무 불안해요.','어머, 집 쪽 문제까지 안 돌려드리겠다는 건 아니에요.'],
-  care:['제 사정으로 포기하는 경우에는 일부 공제해도 괜찮아요. 집 쪽 문제일 때만 돌려주세요.','그렇게 구분해 준다면 저도 괜찮죠~'],
-  full:'임대인 사정이나 집의 하자로 계약이 안 되면 계약금을 전액 돌려준다고 적어 주세요.',
-  mid:'제 사정으로 해지해도 계약금의 절반은 돌려주시면 어때요?',
-  counter:'계약금도 말로 해드릴게요~ 문서까지 고치긴 번거롭죠?',
-  midText:'계약금은 임차인 사정으로 계약이 이행되지 않는 경우 절반을 공제하고 반환한다.',
-  bad:['verbal','돌려주신다는 말씀 믿을게요.'],
-  re:{full:/(임대인|집주인|집).*(사정|하자|문제).*(전액|돌려|반환)|전액.*(돌려|반환)|하자.*(반환|돌려)/,mid:/절반|반만|일부|공제|반반/,reason:/하자|서류|문제|불안|너무|부담|못 ?돌려|억울|등기/,care:/제 ?사정|공제|구분|집 ?쪽|이해|대신/}},
  a8:{open:'집 판다는 얘기 아니에요~ 그냥 형식이에요. 걱정 마세요!',
-  why:['매매나 담보 제공을 나중에 알려 주시는 이유가 있어요?','급하게 바뀔 수도 있어서 미리 알리기 어려울 때가 있어서요.','집주인의 사정: 일정이 급히 바뀔 수 있음'],
+  why:['통지를 등기 완료 후에 보내는 이유가 있어요?','급하게 바뀔 수도 있어서 미리 알리기 어려울 때가 있어서요.','집주인의 사정: 일정이 급히 바뀔 수 있음'],
   reason:['보증금이 걸려 있어서, 집 권리가 바뀌는 건 미리 알아야 안심이 돼요.','어머, 그건 그렇죠. 세입자 입장에서는요.'],
   care:['자세한 내용은 말씀 안 하셔도 되고, 변동 전에 알려 주기만 하면 돼요.','그 정도라면 어렵진 않죠~'],
   full:'매매나 담보 제공 같은 권리 변동은 진행하기 전에 미리 알려 준다고 적어 주세요.',
@@ -791,52 +773,36 @@ const D3={
   clauses:[
    {id:'b1',risk:false,text:'임차인은 입주 후 전입신고를 하며, 임대인은 확정일자 등 필요한 절차에 협조한다.',
     check:'보증금을 지키는 절차에 협조하는 조항이에요. 한쪽에만 불리한지 읽어 보세요.',ask:'네, 당연히 협조해요. 서류 필요하면 말씀하세요.',learn:'전입신고와 확정일자 등 절차에 협조하도록 한 일반적인 조항이에요. 구체적 요건은 공공기관에 확인하세요.'},
-   {id:'b2',risk:true,key:'향후 추가 설정될 수 있고 임차인은 이에 이의하지 않는다.',text:'이 주택에는 임대인이 정한 금융기관의 담보대출이 설정되어 있으며, 향후 추가 설정될 수 있고 임차인은 이에 이의하지 않는다.',
-    check:'지금 있는 대출이 아니라 앞으로 늘어날 수 있다는 부분과 ‘이의하지 않는다’를 보세요. 등기부 요약 메시지와 비교해 보세요.',
+   {id:'b2',risk:true,key:'필요 시 금융기관과 협의하여 담보 관계를 조정할 수 있다.',text:'이 주택에는 채권최고액 2억 원의 근저당이 설정되어 있으며, 임대인은 필요 시 금융기관과 협의하여 담보 관계를 조정할 수 있다.',
+    check:'‘담보 관계를 조정’이 대출을 더 받을 수 있다는 뜻은 아닐까요? 앞에 적힌 2억 원이 그 뒤에도 그대로일지 등기부 요약 메시지와 비교해 보세요.',
     ask:'대출은 다 있어요. 시간 없으니 넘어가시죠.',
-    learn:'앞으로 담보가 더 늘어나면 보증금을 돌려받을 순위와 안전성이 달라질 수 있어요. 추가 설정 전에 알리거나 동의를 받는지 확인해 보세요.',
+    learn:'‘담보 관계 조정’처럼 모호한 표현은 추가 대출을 받을 수 있다는 뜻이 될 수 있어요. 담보가 늘면 보증금을 돌려받을 순위와 안전성이 달라지니, 추가 설정 전에 알리거나 동의를 받는지 확인해 보세요.',
     fix:{delete:{ok:false,say:'대출 안내를 빼면 안 되죠. 시간 없는데 왜 이러세요.'},
          modify:{ok:true,say:'알겠어요, 추가 설정 때는 동의 구하는 걸로 적죠. 빨리 하세요.',newText:'임대인은 임차인의 동의 없이 이 주택에 추가 담보를 설정하지 않는다.'},
          explain:{ok:true,say:'대출이 있어야 건물이 굴러가요…',reveal:'→ 추가 설정을 막거나 사전 동의를 요청해 보세요.'}}},
-   {id:'b3',risk:true,key:'입주 당시 상태를 모두 인정한 것으로 본다.',text:'임차인은 입주 후 7일 이내에 하자를 서면으로 통지하지 않으면 입주 당시 상태를 모두 인정한 것으로 본다.',
-    check:'‘7일’이 현실적인 기간인지, 눈에 안 보이는 하자는 어떻게 되는지 생각해 보세요.',
+   {id:'b3',risk:true,key:'입주 후 7일 이내 서면으로 이의하지 않은 사항은 입주 당시 상태에 포함된 것으로 본다.',text:'임차인은 입주 시 시설 상태를 확인하였으며, 입주 후 7일 이내 서면으로 이의하지 않은 사항은 입주 당시 상태에 포함된 것으로 본다.',
+    check:'‘확인하였으며’라고 미리 적어 둔 것과 ‘7일’이 현실적인 기간인지, 눈에 안 보이는 하자는 어떻게 되는지 생각해 보세요.',
     ask:'하자는 입주할 때 보면 되죠. 시간 없어요.',
-    learn:'하자 통지 기간이 짧고 ‘모두 인정’으로 이어지면 나중에 발견한 하자의 책임이 임차인에게 넘어갈 수 있어요. 입주 사진과 숨은 하자 처리 방식을 확인해 보세요.',
+    learn:'‘확인하였다’고 미리 적고 짧은 이의 기간까지 두면, 나중에 발견한 하자도 입주 당시부터 있던 것으로 간주돼 책임이 임차인에게 넘어갈 수 있어요. 입주 사진과 숨은 하자 처리 방식을 확인해 보세요.',
     fix:{delete:{ok:false,say:'하자 확인 절차가 없으면 서로 곤란해서 그건 못 빼요.'},
          modify:{ok:true,say:'사진 남기는 걸로 하죠. 빨리요.',newText:'입주 당시 상태는 사진으로 기록하며, 육안으로 확인하기 어려운 하자는 발견한 때 임대인에게 통지하면 된다.'},
          explain:{ok:true,say:'나중에 책임 따지기 어려워서요…',reveal:'→ 사진 기록과 숨은 하자 처리 방식을 요청해 보세요.'}}},
-   {id:'b4',risk:true,key:'새 임차인을 직접 구해야 하며, 중개보수는 임차인이 부담한다.',text:'임차인이 계약 기간 만료 전에 퇴실하는 경우 새 임차인을 직접 구해야 하며, 중개보수는 임차인이 부담한다.',
-    check:'중간에 나가야 할 때 누가 무엇을 해야 하는지 보세요. 한쪽에만 책임이 있나요?',
-    ask:'나가실 일 없잖아요. 그냥 문구예요.',
-    learn:'중도 퇴실 시 새 임차인을 구하는 책임과 비용을 임차인에게만 지우면 퇴실 시기를 정하기 어려워져요. 책임 분담이 공정한지 확인해 보세요.',
-    fix:{delete:{ok:false,say:'공실 대비 조항이라 빼면 안 돼요.'},
-         modify:{ok:true,say:'중개보수는 우리가 내는 걸로 하죠. 빨리 정리해요.',newText:'임차인이 중도 퇴실하는 경우 새 임차인은 임대인과 임차인이 함께 구하며, 중개보수는 임대인이 부담한다.'},
-         explain:{ok:true,say:'공실이 길어지면 임대인이 곤란해서요…',reveal:'→ 책임과 비용을 나눠 적자고 요청해 보세요.'}}},
-   {id:'b5',risk:false,text:'임차인은 건물의 공용 부분을 깨끗이 사용하고 이웃에게 피해를 주지 않는다.',
-    check:'일반적인 생활 규칙이에요. 구체적인 금액이나 불이익이 따라붙는지 확인해 보세요.',ask:'그럼요, 이웃 분들과 사이좋게요.',learn:'일반적인 공동생활 규칙 조항이에요. 별도의 금전 부담이 연결되지 않았는지만 확인하면 돼요.'},
-   {id:'b6',risk:true,key:'2개월 전 통보로 계약 기간 중에도 계약을 해지할 수 있다.',text:'임대인 또는 직계가족의 실거주가 필요한 경우 임대인은 2개월 전 통보로 계약 기간 중에도 계약을 해지할 수 있다.',
-    check:'해지할 수 있는 사람이 누구인지, 임차인에게는 어떤 보호나 보상이 있는지 보세요.',
+   {id:'b6',risk:true,key:'불가피한 사정이 있는 경우 임차인에게 2개월 전에 통보하고 계약을 종료할 수 있다.',text:'임대인은 본인 또는 직계가족의 실거주 등 불가피한 사정이 있는 경우 임차인에게 2개월 전에 통보하고 계약을 종료할 수 있다.',
+    check:'‘등 불가피한 사정’이 실거주 말고 또 어떤 경우를 뜻하는지, 임차인에게는 어떤 보호나 보상이 있는지 보세요.',
     ask:'실거주는 정말 드문 일이에요. 서두르세요.',
-    learn:'임대인만 중도 해지권을 가지면 거주 안정성이 낮아질 수 있어요. 해지 사유, 통보 기간, 이사 비용 보상이 적혀 있는지 확인해 보세요.',
+    learn:'‘실거주 등 불가피한 사정’처럼 ‘등’이 붙으면 해지 사유가 얼마든지 넓어질 수 있고, 임대인만 중도 종료권을 가지면 거주 안정성이 낮아져요. 해지 사유, 통보 기간, 이사 비용 보상이 적혀 있는지 확인해 보세요.',
     fix:{delete:{ok:true,say:'…그 조항은 뺄게요. 대신 오늘 안에 서명해 주셔야 해요.'},
          modify:{ok:true,say:'6개월 전 통보에 이사비 보상이요? 알겠어요. 빨리 적으세요.',newText:'임대인은 실거주 사유로 계약을 해지하려면 6개월 전에 통보하고 임차인의 이사 비용을 보상한다.'},
          explain:{ok:true,say:'가족 사정이 생길 수도 있어서요…',reveal:'→ 통보 기간과 보상을 요청하거나 조항 삭제를 협상해 보세요.'}}},
-   {id:'b7',risk:true,key:'건물 운영 사정에 따라 별도로 분담한다.',text:'관리비 외에 임차인은 승강기 교체와 외벽 보수 등의 개선비를 건물 운영 사정에 따라 별도로 분담한다.',
-    check:'관리비 8만원 외에 또 낼 돈이 있는지, 금액과 기준이 적혀 있는지 보세요. 중개사의 메시지와 비교해 보세요.',
+   {id:'b7',risk:true,key:'건물 운영 상황에 따라 추가 안내하는 금액을 납부한다.',text:'관리비 8만원은 일상 유지 비용에 한하며, 승강기·외벽 등 중·장기 수선 비용은 건물 운영 상황에 따라 추가 안내하는 금액을 납부한다.',
+    check:'‘추가 안내하는 금액’이 얼마인지, 누가 정하는지 보세요. 관리비 외 별도 비용은 없다는 중개사의 메시지와 비교해 보세요.',
     ask:'그건 정말 큰일 있을 때만이에요. 시간 없어요.',
-    learn:'기준 없이 별도 비용을 분담하게 하면 월 부담을 예측하기 어려워요. 금액·한도·사전 설명이 적혀 있는지 확인해 보세요.',
+    learn:'‘관리비는 8만원’이라 적어 놓고 ‘추가 안내하는 금액’을 따로 내게 하면 월 부담을 예측하기 어려워요. 금액·한도·사전 설명이 적혀 있는지 확인해 보세요.',
     fix:{delete:{ok:false,say:'건물 운영비 조항은 건물주 입장에서 필요해요. 못 빼요.'},
          modify:{ok:true,say:'알겠어요, 개선비는 임대인 쪽에서 내는 걸로 적죠. 빨리요.',newText:'승강기·외벽 등 건물 개선비는 임대인이 부담하며, 임차인은 계약서에 정한 관리비 외에 별도 비용을 부담하지 않는다.'},
          explain:{ok:true,say:'건물이 오래돼서 공사가 필요할 수 있어요…',reveal:'→ 금액 한도와 사전 통지를 요청해 보세요.'}}},
    {id:'b8',risk:false,text:'임대인은 임차인의 퇴실 시 시설 상태를 임차인과 함께 확인한다.',
     check:'같이 확인하는 절차가 있어서 한쪽에 치우치지 않았는지 보세요.',ask:'네, 같이 보고 정리하죠.',learn:'퇴실 시 상태를 함께 확인하는 절차가 있어 분쟁을 줄이는 데 도움이 되는 조항이에요.'},
-   {id:'b9',risk:true,key:'보증금의 10%를 위약금으로 지급하고 이는 감액할 수 없다.',text:'임차인이 서명 후 입주 전에 계약을 철회하는 경우 보증금의 10%를 위약금으로 지급하고 이는 감액할 수 없다.',
-    check:'10%가 실제로 얼마인지 계산해 보고, ‘감액할 수 없다’의 의미를 생각해 보세요.',
-    ask:'오늘 도장 찍으시면 되는데 왜 철회를 생각해요? 문구예요.',
-    learn:'위약금을 정액으로 정하고 감액도 막으면 사정이 생겨도 부담이 커져요. 실제 손해 범위에서 조정할 여지가 있는지 확인해 보세요.',
-    fix:{delete:{ok:false,say:'위약금이 없으면 다른 분을 돌려보낸 제 입장은요? 못 빼요.'},
-         modify:{ok:true,say:'…알겠어요. 실제 손해 범위 안에서 하는 걸로 적으세요. 빨리요.',newText:'임차인이 입주 전에 사정으로 계약을 철회하는 경우 위약금은 임대인의 실제 손해 범위 내로 하며, 임대인 사정으로 인한 경우에는 부과하지 않는다.'},
-         explain:{ok:true,say:'다른 분 계약을 놓치는 손해가 있어서요…',reveal:'→ 실제 손해 범위로 한정해 달라고 요청해 보세요.'}}},
    {id:'b10',risk:false,text:'이 계약에 정하지 않은 사항은 민법 및 주택임대차 관련 법령과 일반 관례에 따른다.',
     check:'일반적인 마무리 조항이에요. 앞의 특약과 충돌하지 않는지 확인하세요.',ask:'그건 기본이죠.',learn:'계약서에 없는 사항은 관련 법령과 관례를 따른다는 일반적인 마무리 조항이에요.'}
   ]},
@@ -845,24 +811,21 @@ const D3={
   {id:'q2',from:'박세영 중개사',t:'관리비는 월 8만원에 공용 전기, 청소 포함이에요. 그 외 별도 비용은 없어요!',on:'start'},
   {id:'q3',from:'박세영 중개사',t:'등기부 요약이에요. 근저당 채권최고액 2억 원, 건물 시세는 3억 5천 정도(가상). 대출은 정상 범위예요~',on:'start'},
   {id:'q4',from:'박세영 중개사',t:'하자는 사진 찍어 두시고, 입주 후 일주일 안에 서면으로 꼭 주세요~ 보통 다들 안 보내서 그냥 넘어가요 ㅎㅎ',on:'b3'},
-  {id:'q5',from:'박세영 중개사',t:'중간에 나가시게 되면 직접 구하셔야 해요. 보통 금방 구해져요~',on:'b4'},
   {id:'q6',from:'박세영 중개사',t:'임대인께서 가족 사정으로 들어오실 수도 있대요. 가능성은 낮아요!',on:'b6'},
-  {id:'q7',from:'박세영 중개사',t:'위약금 문구는 다들 쓰는 거예요 ^^ 어차피 철회하실 일 없잖아요.',on:'b9'},
   {id:'q8',from:'박세영 중개사',t:'지금 다른 팀이 건물 앞에 도착하셨대요. 오늘 안에 서명 안 하시면 어려울 수 있어요.',on:'t150'},
   {id:'q9',from:'박세영 중개사',t:'임대인께서 10분 안에 결정해 달라고 하세요. 빨리 부탁드려요!',on:'t80'},
   {id:'q10',from:'박세영 중개사',t:'지금 안 하시면 다른 팀과 계약합니다. 마지막이에요.',on:'t30'}],
- hints:['시간이 없을수록 돈이 크게 움직이는 문장(보증금·위약금·추가 비용)부터 읽어 보세요. 중개사의 재촉 메시지는 단서가 아니에요.','키워드: ‘추가 설정’ · ‘모두 인정’ · ‘새 임차인을 직접’ · ‘2개월 전 통보’ · ‘별도로 분담’ · ‘감액할 수 없다’','검토 포인트: 보증금 순위가 위험해지지 않나? 하자 통지 기간이 현실적인가? 중도 퇴실 부담이 누구에게? 임대인만 해지할 수 있나? 비용 기준이 문서에 있나? 위약금을 줄일 여지가 있나?'],
+ hints:['시간이 없을수록 돈이 크게 움직이는 문장(보증금·추가 비용)부터 읽어 보세요. 중개사의 재촉 메시지는 단서가 아니에요.','키워드: ‘담보 관계를 조정’ · ‘확인하였으며’ · ‘등 불가피한 사정’ · ‘추가 안내하는 금액’','검토 포인트: 담보가 더 늘어날 수 있나? 이미 확인했다고 적혀 있는데 하자 통지 기간은 현실적인가? 해지 사유가 실거주로만 한정돼 있나? 관리비 외에 또 낼 돈의 기준이 문서에 있나?'],
  guide:[
   ['근저당(담보대출)','집을 담보로 빌린 돈이 등기부에 기록된 거예요. 금액과 앞으로 늘어날 가능성을 보증금과 함께 살펴보세요. 구체적 판단은 전문가·공공기관에 확인하세요.'],
   ['등기부등본','집의 소유자와 담보 상태 등이 적힌 공적 장부예요. 계약 전에 확인하는 것으로 알려져 있어요.'],
   ['하자 통지','집에 있는 문제를 임대인에게 알리는 절차예요. 기간과 방법, 숨은 하자의 처리 방식을 확인해 보세요.'],
-  ['중개보수','중개사에게 지급하는 비용이에요. 누가 얼마를 부담하는지 문서에 적혀 있는지 확인해 보세요.'],
   ['실거주 해지','임대인이 직접 살기 위해 계약을 끝내려는 상황이에요. 사유, 통보 기간, 보상 여부를 확인해 보세요.'],
-  ['위약금','계약을 어겼을 때 내는 돈이에요. 금액 기준과 조정 가능 여부를 확인해 보세요.'],
+  ['추가 비용','관리비 말고 나중에 따로 내라고 할 수 있는 비용이에요. 금액·한도·누가 정하는지가 문서에 적혀 있는지 확인해 보세요.'],
   ['서두름','“오늘만 가능해요” 같은 재촉이 있어도 계약 내용을 확인할 시간은 필요해요. 급하게 서명한 내용은 되돌리기 어려울 수 있어요.'],
   ['특약','기본 조항 외에 당사자가 추가로 합의하는 조건이에요. 눈에 덜 띄어도 효력이 있을 수 있어서 꼭 읽어야 해요.']],
  moods:DATA.moods,
- labels:{b2:['추가 담보','향후 추가 설정에 이의 금지'],b3:['하자 통지','7일 후 상태를 모두 인정'],b4:['중도 퇴실','새 임차인·중개보수를 임차인에게 전가'],b6:['실거주 해지','임대인만 2개월 전 통보로 해지'],b7:['개선비','기준 없이 별도 분담'],b9:['입주 전 철회','10% 위약금·감액 불가']}
+ labels:{b2:['추가 담보','‘담보 관계 조정’이라는 모호한 표현'],b3:['하자 통지','‘확인하였으며’ + 7일 안에 이의 없으면 간주'],b6:['임대인 해지','‘실거주 등 불가피한 사정’으로 2개월 전 통보'],b7:['추가 비용','‘추가 안내하는 금액’ 납부']}
 };
 const T3={
  b2:{open:'아, 대출이요? 요즘 건물에 대출 없는 데가 어딨어요. 시간 없는데 빨리 가시죠.',
@@ -885,18 +848,8 @@ const T3={
   midText:'임차인은 입주 후 30일 이내에 하자를 서면으로 통지할 수 있다.',
   bad:['push','이 조항은 통째로 빼 주세요.'],
   re:{full:/사진|기록|촬영|발견.*(즉시|때|후)|(숨은|눈에 ?안|보이지 ?않).*하자/,mid:/(30|삼십|한 ?달|1 ?개월|두 ?달|60) ?(일|개월)?|기간.*(늘|연장)|늘려|연장/,reason:/누수|곰팡이|숨은|안 ?보|못 ?찾|찾기|억울|어려|발견|바로 ?알/,care:/사진|같이|함께|확인|이해|협조/}},
- b4:{open:'중간에 나가실 일 없으시잖아요? 혹시 모르니까 넣어 둔 거예요.',
-  why:['중간에 나가면 왜 제가 새 임차인을 구해야 하나요?','집이 비면 임대인 손해가 커서, 대신 구해 주면 문제없다는 취지예요.','중개사의 설명: 공실 방지가 목적이에요. 구하는 책임이 임차인에게만 있어요.'],
-  reason:['직접 구하는 일이 쉽지 않고, 못 구하면 계속 월세를 내야 할 수도 있어서 부담이 커요.','맞아요, 못 구하면 답이 없죠. 그건 좀 과하긴 해요.'],
-  care:['제가 구하는 걸 돕고, 후보가 있으면 소개도 할게요. 퇴실 날짜도 미리 알릴게요.','그렇게 협조해 준다면 임대인께도 설명이 되겠네요.'],
-  full:'새 임차인은 임대인과 함께 구하고, 중개보수는 임대인이 부담한다고 적어 주세요.',
-  mid:'중개보수를 반반 부담하는 걸로 하면 어때요?',
-  counter:'보수 반반이면 가능해요. 빨리 정리하죠. 어때요?',
-  midText:'중도 퇴실 시 새 임차인은 임대인과 임차인이 함께 구하고, 중개보수는 절반씩 부담한다.',
-  bad:['push','이대로면 계약하기 어려워요.'],
-  re:{full:/(임대인).*(부담|같이|함께)|함께 ?구|같이 ?구|(임대인).*(구하)/,mid:/반반|절반|반씩|나눠|일부/,reason:/부담|못 ?구|구하기|어려|월세|계속|과해|과도|쉽지/,care:/돕|도와|소개|협조|미리|알릴|이해/},midFirst:1},
  b6:{open:'실거주 조항이요? 그런 일은 거의 없어요. 빨리 확인하시죠.',
-  why:['실거주 때문에 해지하면 제 이사 비용은요?','그건 따로 정해진 게 없어요. 대신 2개월 여유가 있잖아요.','중개사의 설명: 임대인에게만 해지권이 있고 보상 내용은 문서에 없어요.'],
+  why:['‘등 불가피한 사정’이 어떤 경우예요? 그때 제 이사 비용은요?','그건 따로 정해진 게 없어요. 대신 2개월 여유가 있잖아요.','중개사의 설명: 임대인에게만 해지권이 있고 보상 내용은 문서에 없어요.'],
   reason:['2년 계약인데 2개월 만에 나가라면 새 집과 이사 비용을 감당하기 힘들어요.','음, 세입자 입장에선 갑작스럽겠네요.'],
   care:['정말 필요한 사정이면 이해해요. 이사 비용만 보상해 주세요.','보상이 정해진 거면 저도 설명하기 편하죠.'],
   full:'실거주로 해지하더라도 6개월 전에 알리고 이사 비용을 보상한다고 적어 주세요.',
@@ -915,16 +868,6 @@ const T3={
   midText:'임차인이 분담하는 개선비는 연 10만원을 한도로 하며 사전에 통지한다.',
   bad:['push','기준 없는 비용 조항이면 계약 못 해요.'],
   re:{full:/(임대인).*(부담)|관리비만|별도.*(없|안|않)|추가.*(없|안|않)/,mid:/한도|상한|연간|최대|사전|미리|알려|\d+ ?만 ?원/,reason:/예산|기준|금액|모르|알 ?수 ?없|불확실|곤란|나중|청구/,care:/분담|필요한|공사|이해|대신|설명/}},
- b9:{open:'오늘 계약하시는 거잖아요. 철회할 일 없으시면 괜찮은 문구예요.',
-  why:['10%를 감액도 못 하는 이유가 뭐예요?','오늘 다른 팀 계약을 거절하는 거라서 그 손해를 막으려는 거예요.','중개사의 설명: 다른 문의를 돌려보내는 손해 때문이라는 설명이에요. 기준은 문서에 없어요.'],
-  reason:['보증금이 5천만원이라 10%면 500만원이에요. 서류에 문제가 생겨도 못 줄인다는 건 부담이 커요.','500만원이면 크긴 하네요…'],
-  care:['임대인 사정이 아닌 제 사정으로 철회할 때만 적용하고, 실제 손해 한도 안에서 하면 합리적이잖아요.','실손해 안에서라면 설명하기 어렵진 않죠.'],
-  full:'임대인 쪽 문제로 계약이 어그러지면 위약금 없이 하고, 제 사정이어도 실제 손해 범위로 줄일 수 있다고 적어 주세요.',
-  mid:'위약금을 5%로 낮춰 주시면 어때요?',
-  counter:'5%까지는 말해 볼게요. 감액 문구까지는 어려워요. 어때요?',
-  midText:'임차인이 입주 전에 철회하는 경우 위약금은 보증금의 5%로 한다.',
-  bad:['push','이 조항이 그대로면 사인 못 하겠어요.'],
-  re:{full:/(실제|실손|실질).*(손해|범위)|손해.*(범위|한도|만큼)|(임대인).*(사정|문제).*(없|면제|안)/,mid:/(5|3|오|삼) ?(%|퍼센트|프로)|퍼센트|%|낮|줄/,reason:/500|오백|부담|서류|크|과|문제|억울|못 ?줄/,care:/임차인 ?사정|제 ?사정|합리|한도|실제|이해|대신/},midFirst:1}
 };
 STAGES.push({DATA:D2,TALK:T2,PICS:{}});
 STAGES.push({DATA:D3,TALK:T3,PICS:{}});
